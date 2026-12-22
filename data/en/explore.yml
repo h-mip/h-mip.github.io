@@ -2,7 +2,7 @@
 explore:
   enable : true
   title : Explore
-  content: "H-MIP Explore is where we share the project's results: an interactive map of where, when and during which activities people in Catalonia are bitten by mosquitoes, together with our data and code."
+  content: "H-MIP Explore is where we share the project's results: an interactive map of where, when and during which activities people in Catalonia are bitten by mosquitoes, together with our data and code. It also presents the [daily mosquito estimates](https://h-mip.com/explore/en/daily-estimates/) for Barcelona, Catalonia and Girona that came out of H-MIP's research in collaboration with the E4Warning project."
   button:
     label: "Explore the map and data"
     url: "https://h-mip.com/explore/en/"

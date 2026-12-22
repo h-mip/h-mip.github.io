@@ -2,7 +2,7 @@
 explore:
   enable : true
   title : Explora
-  content: "A H-MIP Explora compartim els resultats del projecte: un mapa interactiu d'on, quan i durant quines activitats les persones reben picades de mosquit a Catalunya, juntament amb les nostres dades i el nostre codi."
+  content: "A H-MIP Explora compartim els resultats del projecte: un mapa interactiu d'on, quan i durant quines activitats les persones reben picades de mosquit a Catalunya, juntament amb les nostres dades i el nostre codi. També hi presentem les [estimacions diàries de mosquits](https://h-mip.com/explore/estimacions-diaries/) de Barcelona, Catalunya i Girona que han sorgit de la recerca d'H-MIP en col·laboració amb el projecte E4Warning."
   button:
     label: "Explora el mapa i les dades"
     url: "https://h-mip.com/explore/"
